@@ -1,0 +1,21 @@
+{
+  "name": "geomotive-ooh-planner",
+  "version": "1.0.9",
+  "license": "AGPL-3.0-only",
+  "description": "Use an existing METER account to research OOH/DOOH inventory and calculate projected audience, OTS and Reach. Provides analytical planning only; no advertising placement, subscription purchase, upgrade or payment workflow.",
+  "author": {
+    "name": "GEOMOTIVE",
+    "url": "https://geomotive.io"
+  },
+  "homepage": "https://meter.ad",
+  "repository": "https://github.com/GEOMOTIVE/meter-claude-plugin",
+  "keywords": [
+    "ooh",
+    "dooh",
+    "media-planning",
+    "audience",
+    "reach",
+    "ots"
+  ],
+  "privacyPolicyUrl": "https://meter.ad/privacy-policy"
+}

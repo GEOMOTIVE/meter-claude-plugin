@@ -1,14 +1,14 @@
 {
-  "name": "meter-plugins",
+  "name": "geomotive-plugins",
   "owner": {
-    "name": "METER",
-    "url": "https://meter.ad"
+    "name": "GEOMOTIVE",
+    "url": "https://geomotive.io"
   },
   "plugins": [
     {
-      "name": "meter",
-      "source": "./",
-      "description": "OOH/DOOH inventory and projected audience calculations with METER."
+      "name": "geomotive-ooh-planner",
+      "source": "./claude-directory",
+      "description": "Use an existing METER account to research OOH/DOOH inventory and calculate projected audience, OTS and Reach. Provides analytical planning only; no advertising placement, subscription purchase, upgrade or payment workflow."
     }
   ],
   "metadata": {
